@@ -1,0 +1,1 @@
+PASS: actual SQLite utility reset, parameterised read, blocked write, expected/actual evidence, failure on mismatch. Test attachment used a stub, not live Playwright.

@@ -1,0 +1,62 @@
+{
+	"usernameInput": {
+		"primary": "role=textbox[name='Username']",
+		"fallbacks": [
+			"input[name='username']",
+			"input[placeholder='Username']"
+		],
+		"type": "input",
+		"fingerprint": {
+			"tag": null,
+			"id": null,
+			"testId": null,
+			"text": null,
+			"cssPath": null
+		}
+	},
+	"passwordInput": {
+		"primary": "role=textbox[name='Password']",
+		"fallbacks": [
+			"input[name='password']",
+			"input[placeholder='Password']"
+		],
+		"type": "input",
+		"fingerprint": {
+			"tag": null,
+			"id": null,
+			"testId": null,
+			"text": null,
+			"cssPath": null
+		}
+	},
+	"signInButton": {
+		"primary": "role=button[name='Sign in']",
+		"fallbacks": [
+			"button[type='submit']",
+			"text=Sign in"
+		],
+		"type": "button",
+		"fingerprint": {
+			"tag": "button",
+			"id": null,
+			"testId": null,
+			"text": "Sign in",
+			"cssPath": null
+		}
+	},
+	"invalidCredentialsAlert": {
+		"primary": "[role=alert]",
+		"fallbacks": [
+			"text=Invalid credentials",
+			"role=alert"
+		],
+		"type": "text",
+		"fingerprint": {
+			"tag": null,
+			"id": null,
+			"testId": null,
+			"text": "Invalid credentials",
+			"cssPath": null
+		}
+	}
+}

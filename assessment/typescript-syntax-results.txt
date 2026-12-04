@@ -1,0 +1,1 @@
+7 TypeScript files checked for syntax; 0 errors (not a type-check).

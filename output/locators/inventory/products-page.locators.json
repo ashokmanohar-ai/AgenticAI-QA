@@ -1,0 +1,77 @@
+{
+	"productRows": {
+		"primary": "tbody tr",
+		"fallbacks": [
+			"table tbody tr",
+			"tr"
+		],
+		"type": "structural",
+		"fingerprint": {
+			"tag": "tr",
+			"id": null,
+			"testId": null,
+			"text": null,
+			"cssPath": null
+		}
+	},
+	"newOrderLink": {
+		"primary": "role=link[name='New order']",
+		"fallbacks": [
+			"main a[href='/orders/new']",
+			"text=New order"
+		],
+		"type": "link",
+		"fingerprint": {
+			"tag": null,
+			"id": null,
+			"testId": null,
+			"text": null,
+			"cssPath": null
+		}
+	},
+	"productNameCells": {
+		"primary": "tbody tr td:nth-child(2)",
+		"fallbacks": [
+			"table tbody tr td:nth-child(2)",
+			"tbody tr > td:nth-of-type(2)"
+		],
+		"type": "structural",
+		"fingerprint": {
+			"tag": "td",
+			"id": null,
+			"testId": null,
+			"text": null,
+			"cssPath": null
+		}
+	},
+	"searchProductsInput": {
+		"primary": "role=textbox[name='Search products']",
+		"fallbacks": [
+			"input[placeholder='Name or product ID']",
+			"input[aria-label='Search products']"
+		],
+		"type": "input",
+		"fingerprint": {
+			"tag": null,
+			"id": null,
+			"testId": null,
+			"text": null,
+			"cssPath": null
+		}
+	},
+	"searchButton": {
+		"primary": "role=button[name='Search']",
+		"fallbacks": [
+			"button:has-text('Search')",
+			"text=Search"
+		],
+		"type": "button",
+		"fingerprint": {
+			"tag": "button",
+			"id": null,
+			"testId": null,
+			"text": "Search",
+			"cssPath": null
+		}
+	}
+}

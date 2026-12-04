@@ -1,0 +1,107 @@
+{
+  "orderIdValue": {
+    "primary": "dl > dt:has-text('Order ID') + dd",
+    "fallbacks": [
+      "dl dd:nth-of-type(1)",
+      "xpath=//dt[normalize-space(.)='Order ID']/following-sibling::dd[1]"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": "dd",
+      "id": null,
+      "testId": null,
+      "text": null,
+      "cssPath": null
+    }
+  },
+  "orderProductValue": {
+    "primary": "dl > dt:has-text('Product') + dd",
+    "fallbacks": [
+      "dl dd:nth-of-type(2)",
+      "xpath=//dt[normalize-space(.)='Product']/following-sibling::dd[1]"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": "dd",
+      "id": null,
+      "testId": null,
+      "text": null,
+      "cssPath": null
+    }
+  },
+  "orderQuantityValue": {
+    "primary": "dl > dt:has-text('Quantity') + dd",
+    "fallbacks": [
+      "dl dd:nth-of-type(3)",
+      "xpath=//dt[normalize-space(.)='Quantity']/following-sibling::dd[1]"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": "dd",
+      "id": null,
+      "testId": null,
+      "text": null,
+      "cssPath": null
+    }
+  },
+  "orderTotalValue": {
+    "primary": "dl > dt:has-text('Total') + dd",
+    "fallbacks": [
+      "dl dd:nth-of-type(4)",
+      "xpath=//dt[normalize-space(.)='Total']/following-sibling::dd[1]"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": "dd",
+      "id": null,
+      "testId": null,
+      "text": null,
+      "cssPath": null
+    }
+  },
+  "remainingStockValue": {
+    "primary": "dl > dt:has-text('Remaining stock') + dd",
+    "fallbacks": [
+      "dl dd:nth-of-type(5)",
+      "xpath=//dt[normalize-space(.)='Remaining stock']/following-sibling::dd[1]"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": "dd",
+      "id": null,
+      "testId": null,
+      "text": null,
+      "cssPath": null
+    }
+  },
+  "capturedOrderId": {
+    "primary": "dl > dt:has-text('Order ID') + dd",
+    "fallbacks": [
+      "dl dd:nth-of-type(1)",
+      "xpath=//dt[normalize-space(.)='Order ID']/following-sibling::dd[1]"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": "dd",
+      "id": null,
+      "testId": null,
+      "text": null,
+      "cssPath": null
+    }
+  },
+  "orderSuccessStatus": {
+    "primary": "role=status[name='Order created successfully']",
+    "fallbacks": [
+      "[role='status']",
+      "text=Order created successfully"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": null,
+      "id": null,
+      "testId": null,
+      "text": "Order created successfully",
+      "cssPath": null
+    }
+  }
+}

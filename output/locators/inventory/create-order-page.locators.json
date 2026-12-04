@@ -1,0 +1,92 @@
+{
+  "quantityInput": {
+    "primary": "role=spinbutton[name='Quantity']",
+    "fallbacks": [
+      "label=Quantity",
+      "role=spinbutton"
+    ],
+    "type": "input",
+    "fingerprint": {
+      "tag": null,
+      "id": null,
+      "testId": null,
+      "text": "Quantity",
+      "cssPath": null
+    }
+  },
+  "placeOrderButton": {
+    "primary": "role=button[name='Place order']",
+    "fallbacks": [
+      "text=Place order",
+      "role=button"
+    ],
+    "type": "button",
+    "fingerprint": {
+      "tag": null,
+      "id": null,
+      "testId": null,
+      "text": "Place order",
+      "cssPath": null
+    }
+  },
+  "productSelect": {
+    "primary": "role=combobox[name='Product']",
+    "fallbacks": [
+      "label=Product",
+      "select"
+    ],
+    "type": "select",
+    "fingerprint": {
+      "tag": null,
+      "id": null,
+      "testId": null,
+      "text": null,
+      "cssPath": null
+    }
+  },
+  "insufficientInventoryAlert": {
+    "primary": "[role=alert]",
+    "fallbacks": [
+      "text=Insufficient inventory",
+      "role=alert"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": null,
+      "id": null,
+      "testId": null,
+      "text": "Insufficient inventory",
+      "cssPath": null
+    }
+  },
+  "createOrderHeading": {
+    "primary": "role=heading[name='Create order']",
+    "fallbacks": [
+      "h1:has-text('Create order')",
+      "text=Create order"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": null,
+      "id": null,
+      "testId": null,
+      "text": "Create order",
+      "cssPath": null
+    }
+  },
+  "positiveQuantityAlert": {
+    "primary": "[role=alert]",
+    "fallbacks": [
+      "text=Quantity must be a positive integer",
+      "role=alert"
+    ],
+    "type": "text",
+    "fingerprint": {
+      "tag": null,
+      "id": null,
+      "testId": null,
+      "text": "Quantity must be a positive integer",
+      "cssPath": null
+    }
+  }
+}
